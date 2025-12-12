@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/std_invoke_apply.dir/main.cpp.o -o std_invoke_apply 

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/structured_bindings.dir/main.cpp.o -o structured_bindings 

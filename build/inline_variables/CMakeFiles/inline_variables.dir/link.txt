@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/inline_variables.dir/main.cpp.o -o inline_variables 

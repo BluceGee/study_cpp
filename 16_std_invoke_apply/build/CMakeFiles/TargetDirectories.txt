@@ -1,0 +1,3 @@
+/home/guozengxin/works/tools/study/cpp17/std_invoke_apply/build/CMakeFiles/std_invoke_apply.dir
+/home/guozengxin/works/tools/study/cpp17/std_invoke_apply/build/CMakeFiles/edit_cache.dir
+/home/guozengxin/works/tools/study/cpp17/std_invoke_apply/build/CMakeFiles/rebuild_cache.dir

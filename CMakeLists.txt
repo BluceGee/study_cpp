@@ -1,0 +1,27 @@
+cmake_minimum_required(VERSION 3.10)
+
+project(Cpp17Features VERSION 1.0)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED True)
+
+# Add all feature directories
+add_subdirectory(01_structured_bindings)
+add_subdirectory(02_if_switch_initializers)
+add_subdirectory(03_fold_expressions)
+add_subdirectory(04_class_template_argument_deduction)
+add_subdirectory(05_constexpr_if)
+add_subdirectory(06_inline_variables)
+add_subdirectory(07_nested_namespaces)
+add_subdirectory(08_init_capture)
+add_subdirectory(09_nodiscard_attributes)
+add_subdirectory(10_std_optional)
+add_subdirectory(11_std_variant)
+add_subdirectory(12_std_any)
+add_subdirectory(13_std_string_view)
+add_subdirectory(14_std_filesystem)
+add_subdirectory(15_std_byte)
+add_subdirectory(16_std_invoke_apply)
+add_subdirectory(17_std_scoped_lock)
+add_subdirectory(18_std_string_new_methods)
+add_subdirectory(19_std_map_new_methods)

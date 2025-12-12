@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/nodiscard_attributes.dir/main.cpp.o -o nodiscard_attributes 

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/std_scoped_lock.dir/main.cpp.o -o std_scoped_lock 

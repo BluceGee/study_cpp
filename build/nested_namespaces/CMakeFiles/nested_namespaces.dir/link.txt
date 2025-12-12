@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/nested_namespaces.dir/main.cpp.o -o nested_namespaces 

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/if_switch_initializers.dir/main.cpp.o -o if_switch_initializers 

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/std_string_new_methods.dir/main.cpp.o -o std_string_new_methods 
